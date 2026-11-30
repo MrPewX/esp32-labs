@@ -8,7 +8,6 @@ import { CopyCommand } from "@/ui/CopyCommand";
 import { Icon } from "@/ui/Icon";
 import { PartIcon } from "@/ui/parts/PartIcon";
 import { RichText } from "@/ui/RichText";
-import { LabSourceLink } from "./LabSourceLink";
 import styles from "./LessonHeader.module.css";
 import { PinsUsed } from "./PinsUsed";
 import { VariantSwitch } from "./VariantSwitch";

@@ -1,12 +1,9 @@
 import { type ReactNode, useEffect, useId, useRef } from "react";
 import { Trans, useTranslation } from "react-i18next";
-import { GithubMark } from "@/ui/GithubMark";
 import { Icon } from "@/ui/Icon";
 import { RichText } from "@/ui/RichText";
-import { XMark } from "@/ui/XMark";
-import { AUTHOR_LINKS, COFFEE_URL, ISSUES_URL, isOutside } from "./about-links";
+import { ISSUES_URL, isOutside } from "./about-links";
 import styles from "./AboutDialog.module.css";
-import { Contributors } from "./Contributors";
 
 /**
  * The top bar's "About" button and the modal it opens: what the guide is and is not, who made it,
