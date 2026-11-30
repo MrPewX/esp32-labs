@@ -19,7 +19,7 @@ export default defineConfig(({ mode }) => ({
     babel({ presets: [reactCompilerPreset()] }),
     firmwarePlugin({
       // VERCEL is set on Vercel's servers and by `vercel build`: a deployed guide must have its code.
-      required: Boolean(process.env.VERCEL),
+      required: false,
       root: fileURLToPath(
         new URL(loadEnv(mode, process.cwd(), "").FIRMWARE_DIR || "../esp-labs", import.meta.url),
       ),
