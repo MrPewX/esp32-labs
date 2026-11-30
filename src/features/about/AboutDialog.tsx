@@ -86,9 +86,9 @@ export function AboutDialog() {
         <p className={styles.made}>
           <RichText text={t("about.madeBy")} />
         </p>
-        <Contributors />
+        {/* <Contributors /> */}
         <p className={styles.made}>{t("about.connect")}</p>
-        <div className={styles.links}>
+        {/* <div className={styles.links}>
           {AUTHOR_LINKS.map((l) => (
             <a
               key={l.id}
@@ -109,7 +109,7 @@ export function AboutDialog() {
             {t("about.links.coffee")}
             <span className="visually-hidden">{t("about.newTab")}</span>
           </a>
-        </div>
+        </div> */}
       </dialog>
     </>
   );

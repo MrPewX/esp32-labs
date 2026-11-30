@@ -45,9 +45,7 @@ export function AppLayout() {
       ) : null}
       <header className={styles.top}>
         <Link to="/" className={styles.brand}>
-          <span className={styles.mark} aria-hidden="true">
-            <Icon name="chip" size={20} />
-          </span>
+          <img src="/logo.png" alt="Logo" style={{ width: 38, height: 38, borderRadius: 10 }} />
           <span>
             <span className={styles.eyebrow}>esp-labs</span>
             <span className={styles.name}>
@@ -88,7 +86,7 @@ export function AppLayout() {
         <Outlet />
       </main>
       <p className={styles.foot}>
-        {t("layout.footnote")} <Link to="/parts">{t("layout.partsLink")}</Link>
+        <Link to="/parts">{t("layout.partsLink")}</Link>
       </p>
       <BackToTop />
       <ScrollRestoration />

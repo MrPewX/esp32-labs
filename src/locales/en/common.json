@@ -1,7 +1,7 @@
 {
   "app": {
     "title": "ESP32-S3 Bench Guide",
-    "loading": "Loading the bench guide…",
+    "loading": "Loading the Mengenal ESP32…",
     "loadingSettings": "Loading settings…"
   },
   "language": {
@@ -13,7 +13,7 @@
   "layout": {
     "skip": "Skip to content",
     "loading": "Loading",
-    "brand": "ESP32-S3 <part>bench guide</part>",
+    "brand": "ESP32-S3 <part>Mengenal ESP32</part>",
     "sections": "Sections",
     "nav": {
       "labs": "Labs",

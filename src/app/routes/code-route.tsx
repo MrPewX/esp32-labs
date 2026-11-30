@@ -48,7 +48,7 @@ export function Component() {
               onChange={chooseVariant}
             />
           ) : null}
-          <LabSourceLink cmd={lesson.cmd} />
+          {/* <LabSourceLink cmd={lesson.cmd} /> */}
         </div>
       </div>
       <LessonTabs lesson={lesson} current="code" hideOnScroll />

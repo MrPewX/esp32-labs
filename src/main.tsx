@@ -35,4 +35,4 @@ createRoot(container, {
     <App />
   </StrictMode>,
 );
-log.info("bench guide started");
+log.info("Mengenal ESP32 started");

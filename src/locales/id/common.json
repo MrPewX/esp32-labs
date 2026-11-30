@@ -1,0 +1,248 @@
+{
+  "app": {
+    "title": "Mengenal ESP32",
+    "loading": "Memuat Mengenal ESP32…",
+    "loadingSettings": "Memuat pengaturan…"
+  },
+  "language": {
+    "label": "Bahasa",
+    "auto": "Otomatis",
+    "autoHint": "Mengikuti browser Anda: {{name}}",
+    "button": "Bahasa: {{name}}. Ganti bahasa"
+  },
+  "layout": {
+    "skip": "Lanjut ke konten",
+    "loading": "Memuat",
+    "brand": "ESP32-S3 <part>Mengenal ESP32</part>",
+    "sections": "Bagian",
+    "nav": {
+      "labs": "Lab",
+      "chip": "Lembar Data",
+      "settings": "Pengaturan"
+    },
+    "footnote": "Layout pin mengikuti Espressif DevKitC-1 v1.0. Clone hampir identik, tetapi label di papan Anda selalu benar. Tanda centang Anda hanya disimpan di browser ini.",
+    "partsLink": "Perpustakaan komponen",
+    "new": "Baru"
+  },
+  "titles": {
+    "labs": "Lab · Mengenal ESP32",
+    "lesson": "{{id}} · {{title}} · Mengenal ESP32",
+    "code": "Kode {{id}} · {{title}} · Mengenal ESP32",
+    "parts": "Perpustakaan komponen · Mengenal ESP32",
+    "settings": "Pengaturan · Mengenal ESP32",
+    "chip": "{{page}} · Lembar Data · Mengenal ESP32"
+  },
+  "routeError": {
+    "code": "Error",
+    "notFound": "Tidak ada apa-apa di pin ini.",
+    "failed": "Halaman ini berhenti bekerja.",
+    "unknown": "Terjadi kesalahan.",
+    "back": "Kembali ke pelajaran Anda",
+    "reasons": {
+      "noPage": "Halaman tidak ditemukan",
+      "noTheme": "Tidak ada tema bernama “{{id}}”",
+      "noLesson": "Tidak ada pelajaran bernama “{{id}}”",
+      "plannedLesson": "Pelajaran {{id}} sudah direncanakan, belum ditulis",
+      "noBlock": "Tidak ada blok bernama “{{id}}”"
+    }
+  },
+  "codeRoute": {
+    "none": "Pelajaran ini menyiapkan alat Anda: belum ada program cho papan. Kode pertama yang dibaca ada di pelajaran 01."
+  },
+  "tracks": {
+    "intro": {
+      "title": "Intro",
+      "blurb": "Alat, program pertama, sirkuit pertama"
+    },
+    "display": {
+      "title": "Layar & input",
+      "blurb": "Layar 1.9″ dan tombol"
+    },
+    "wifi": {
+      "title": "Wi-Fi",
+      "blurb": "Pindai, gabung, sajikan halaman, update lewat udara (OTA)"
+    },
+    "rfid": {
+      "title": "RFID & NFC",
+      "blurb": "Kartu, tag, dan medan 13.56 MHz"
+    },
+    "sensors": {
+      "title": "Sensor",
+      "blurb": "Suhu, udara, gerak melalui I2C"
+    },
+    "ble": {
+      "title": "Bluetooth LE",
+      "blurb": "Dengar, pasangkan, kendalikan: ponsel, keyboard, musik"
+    },
+    "sound": {
+      "title": "Suara",
+      "blurb": "Dengar, ukur, tepuk, rekam, lihat nada, putar"
+    }
+  },
+  "states": {
+    "legend": "Apa arti tanda tersebut",
+    "done": {
+      "label": "selesai oleh Anda",
+      "hint": "setiap langkah dicentang"
+    },
+    "works": {
+      "label": "berjalan di papan",
+      "hint": "dikonfirmasi di papan asli"
+    },
+    "built": {
+      "label": "berhasil build, belum di-flash",
+      "hint": "firmware berhasil dikompilasi; coba di papan Anda"
+    },
+    "planned": {
+      "label": "direncanakan",
+      "hint": "dalam roadmap, belum ditulis"
+    }
+  },
+  "stepper": {
+    "label": "Pelajaran dalam tema ini",
+    "state": ", {{state}}"
+  },
+  "trackNav": {
+    "label": "Tema",
+    "soon": "segera",
+    "count": "{{working}}/{{total}}",
+    "plannedTitle": "{{title}}: {{blurb}} (direncanakan)",
+    "working": "{{title}}: {{working}} dari {{total}} berhasil",
+    "loading": "{{title}}: memuat"
+  },
+  "theme": {
+    "label": "Tema warna",
+    "system": "Otomatis",
+    "light": "Terang",
+    "dark": "Gelap"
+  },
+  "board": {
+    "label": "Pinout papan",
+    "legend": {
+      "label": "Legenda",
+      "used": "digunakan di pelajaran ini",
+      "safe": "GPIO aman",
+      "avoid": "hindari",
+      "power": "daya",
+      "ground": "ground",
+      "button": "input tombol",
+      "rfid": "RC522"
+    },
+    "between": {
+      "title": "Di sela pelajaran",
+      "close": "<code>Ctrl+C</code> menutup monitor hanya di Mac. Papan tetap berjalan.",
+      "unplug": "Cabut USB: ini yang menghentikan program dan layar",
+      "rewire": "Ubah kabel saat mati",
+      "check": "Cek VCC ada di 3V3, tidak ada ujung kabel lepas",
+      "flash": "Colokkan, flash pelajaran berikutnya",
+      "warning": "Jangan cabut saat <code>Writing at 0x…</code>. Pin berubah dari output ke input? Flash dulu, baru pasang kabel."
+    },
+    "pinout": {
+      "title": "Pinout ESP32-S3 DevKitC",
+      "use": "{{role}} pada {{pin}}",
+      "uses": "Pelajaran ini menggunakan: {{uses}}.",
+      "none": "Pelajaran ini tidak menggunakan pin header."
+    }
+  },
+  "ui": {
+    "backToTop": "Kembali ke atas",
+    "copy": {
+      "label": "Salin perintah: {{command}}",
+      "idle": "Salin",
+      "copied": "Disalin",
+      "selected": "Dipilih"
+    },
+    "errorBoundary": {
+      "message": "<b>{{name}}</b> berhenti bekerja: {{message}}",
+      "retry": "Coba lagi"
+    },
+    "terminal": {
+      "label": "Monitor serial simulasi",
+      "placeholder": "ketik perintah, tekan Enter",
+      "command": "Perintah"
+    },
+    "stage": {
+      "toolbar": "Putar và zoom tampilan 3D",
+      "turnLeft": "Putar kiri",
+      "turnRight": "Putar kanan",
+      "zoomOut": "Perkecil",
+      "zoomIn": "Perbesar",
+      "recenter": "Kembali ke tampilan awal",
+      "hint": "seret cho memutar · cubit cho zoom",
+      "loading": "Memuat tampilan 3D…",
+      "failed": "Tampilan 3D tidak dapat dimulai di browser ini (membutuhkan WebGL). {{fallback}}"
+    },
+    "sequence": {
+      "flow": "Aliran yang mana",
+      "playback": "Putar ulang",
+      "back": "◀ Kembali",
+      "play": "▶ Putar",
+      "pause": "❚❚ Jeda",
+      "next": "Lanjut ▶",
+      "frame": "frame {{frame}}",
+      "label_one": "Diagram urutan: {{lanes}}. {{count}} langkah; teks di bawah menjelaskan yang sekarang.",
+      "label_other": "Diagram urutan: {{lanes}}. {{count}} langkah; teks di bawah menjelaskan yang sekarang.",
+      "step": {
+        "self": "Langkah {{step}} dari {{total}} · {{from}}",
+        "call": "Langkah {{step}} dari {{total}} · {{from}} → {{to}}",
+        "selfTimed": "Langkah {{step}} dari {{total}} · {{from}} · sekitar {{duration}}",
+        "callTimed": "Langkah {{step}} dari {{total}} · {{from}} → {{to}} · sekitar {{duration}}"
+      }
+    }
+  },
+  "charts": {
+    "showTable": "Tampilkan sebagai tabel",
+    "hideTable": "Sembunyikan tabel",
+    "item": "Item",
+    "value": "Nilai",
+    "valueIn": "Nilai ({{unit}})",
+    "min": "Min",
+    "typical": "Tipikal",
+    "max": "Maks",
+    "start": "Mulai",
+    "end": "Selesai",
+    "size": "Ukuran",
+    "region": "Wilayah",
+    "from": "Dari",
+    "to": "Ke",
+    "via": "Melalui",
+    "state": "Status",
+    "count": "Jumlah",
+    "keeps": "Tetap di",
+    "gain": "×{{ratio}} lebih sedikit",
+    "none": "Belum digunakan",
+    "highlight": "Disorot",
+    "warn": "Hati-hati",
+    "yes": "Ya",
+    "outOf": "{{value}} dari {{max}}"
+  },
+  "offline": {
+    "ready": "Panduan disimpan di perangkat ini: sekarang dapat bekerja offline.",
+    "offline": "Anda sedang offline. Setiap pelajaran tetap berfungsi; gambar referensi yang belum Anda buka sebelumnya membutuhkan koneksi.",
+    "update": "Versi baru dari panduan telah siap.",
+    "reload": "Muat ulang",
+    "later": "Nanti",
+    "dismiss": "OK"
+  },
+  "about": {
+    "button": "Tentang",
+    "open": "Apa ini?",
+    "title": "Apa ini?",
+    "close": "Tutup",
+    "tagline": "Apa ini, dan apa yang bukan.",
+    "intro": "Panduan gratis dan terbuka untuk ESP32-S3: lab langsung yang bisa kamu rangkai dan flash di papan DevKitC-1 sungguhan, simulator untuk dicoba tanpa papan, papan dan pinout 3D, pembaca kode yang menjelaskan firmware baris demi baris, serta datasheet chip yang dibuat mudah dibaca.",
+    "disclaimer": "Ini adalah proyek independen tidak resmi, tidak berafiliasi dengan atau didukung oleh Espressif. Setiap lab dibuat dan dijalankan di papan asli, tetapi perkabelan, pinout, dan angka-angka telah ditinjau dan tidak pernah dijamin: label yang tercetak di papanmu serta dokumen resmi Espressif sendiri yang selalu menjadi acuan utama.",
+    "feedback": "Menemukan kesalahan, atau ingin lab baru? <issues>Laporan di GitHub</issues> adalah cara tercepat cho memperbaikinya.",
+    "madeBy": "Dimodifikasi oleh <b>svanggryp</b>.",
+    "thanks": "",
+    "allContributors": "",
+    "connect": "",
+    "links": {
+      "linkedin": "",
+      "github": "",
+      "x": "",
+      "coffee": ""
+    },
+    "newTab": ""
+  }
+}

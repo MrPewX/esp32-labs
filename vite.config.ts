@@ -98,6 +98,7 @@ export default defineConfig(({ mode }) => ({
     },
   },
   server: { port: 5180 },
+  css: { postcss: { plugins: [] } },
   test: {
     environment: "jsdom",
     setupFiles: ["./src/test/setup.ts"],

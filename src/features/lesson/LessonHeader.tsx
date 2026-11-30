@@ -125,7 +125,7 @@ export function LessonHeader({
       </div>
 
       {lesson.cmd ? <CopyCommand command={lesson.cmd} /> : null}
-      <LabSourceLink cmd={lesson.cmd} className={styles.source} />
+      {/* <LabSourceLink cmd={lesson.cmd} className={styles.source} /> */}
 
       {steps.total ? (
         <button type="button" className={styles.meter} onClick={() => goToSection("sec-steps")}>
