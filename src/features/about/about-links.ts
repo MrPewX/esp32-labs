@@ -9,7 +9,7 @@ export const AUTHOR_LINKS = [
 export const COFFEE_URL = "https://buymeacoffee.com/agharsallah";
 
 /** Where readers report a mistake or propose a lab. */
-export const ISSUES_URL = "https://github.com/agharsallah/esp-labs-web/issues/new/choose";
+export const ISSUES_URL = "https://github.com/MrPewX/esp32-labs/issues";
 
 /** A click on a modal dialog's backdrop targets the dialog itself, outside its box. */
 export function isOutside(
